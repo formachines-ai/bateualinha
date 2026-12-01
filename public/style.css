@@ -6,21 +6,28 @@
 @font-face{font-family:Archivo;font-weight:500;font-display:swap;src:url(/fonts/archivo-500.woff2) format("woff2")}
 @font-face{font-family:Archivo;font-weight:600;font-display:swap;src:url(/fonts/archivo-600.woff2) format("woff2")}
 @font-face{font-family:Archivo;font-weight:700;font-display:swap;src:url(/fonts/archivo-700.woff2) format("woff2")}
+/* T-0018: metric-matched local fallbacks (Arial / Liberation Sans / Helvetica scaled to the web font), so the font swap does not move content (CLS) */
+@font-face{font-family:"Sora Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold");size-adjust:107.3%;ascent-override:90.4%;descent-override:27%;line-gap-override:0%}
+@font-face{font-family:"Sora Fallback";font-weight:800;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold");size-adjust:108.2%;ascent-override:89.7%;descent-override:26.8%;line-gap-override:0%}
+@font-face{font-family:"Archivo Fallback";font-weight:400;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica");size-adjust:98.7%;ascent-override:89.1%;descent-override:21.3%;line-gap-override:0%}
+@font-face{font-family:"Archivo Fallback";font-weight:500;src:local("Arial"),local("ArialMT"),local("Liberation Sans"),local("Helvetica");size-adjust:100.8%;ascent-override:87.3%;descent-override:20.8%;line-gap-override:0%}
+@font-face{font-family:"Archivo Fallback";font-weight:600;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold");size-adjust:97.6%;ascent-override:90.2%;descent-override:21.5%;line-gap-override:0%}
+@font-face{font-family:"Archivo Fallback";font-weight:700;src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Helvetica Bold");size-adjust:99.6%;ascent-override:88.4%;descent-override:21.1%;line-gap-override:0%}
 :root{--bg:#f3f5f8;--surface:#fff;--text:#111418;--muted:#4a5260;--soft:#6b7380;--line:#e2e6ec;--chip:#e7eaef;
   --club:#111418;--club2:#ffffff;--ok:#0a7d3b;color-scheme:light}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Archivo,system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Archivo,"Archivo Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums;overflow-x:hidden}
 a{color:inherit}
 img{max-width:100%;display:block}
 .wrap{max-width:960px;margin:0 auto;padding:0 16px}
 main.wrap{padding-top:16px;padding-bottom:40px}
 .skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:#fff;padding:6px 10px;z-index:9}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-h1,h2,.h,.logo{font-family:Sora,Archivo,system-ui,sans-serif;letter-spacing:-.01em}
+h1,h2,.h,.logo{font-family:Sora,"Sora Fallback",Archivo,"Archivo Fallback",system-ui,sans-serif;letter-spacing:-.01em}
 h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight:800;overflow-wrap:break-word}
 .h{font-weight:700;font-size:18px;margin:26px 0 10px}
-.h small{font-family:Archivo,sans-serif;font-weight:500;font-size:13px;color:var(--soft);margin-left:6px}
+.h small{font-family:Archivo,"Archivo Fallback",sans-serif;font-weight:500;font-size:13px;color:var(--soft);margin-left:6px}
 .h.sm{font-size:14px;margin:16px 0 0}
 .lead{font-size:17px;color:var(--muted);max-width:720px}
 .sub{color:var(--muted);margin:8px 0 0;font-size:15px}
@@ -44,7 +51,7 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 
 /* escudo */
 .crest{flex:none;display:inline-grid;place-items:center;width:var(--s);height:var(--s);border-radius:50%;background:var(--c1);color:#fff;
-  box-shadow:inset 0 0 0 calc(var(--s)/14) var(--c2);font:800 calc(var(--s)/3.6)/1 Sora,sans-serif;letter-spacing:.02em}
+  box-shadow:inset 0 0 0 calc(var(--s)/14) var(--c2);font:800 calc(var(--s)/3.6)/1 Sora,"Sora Fallback",sans-serif;letter-spacing:.02em}
 .crest.img{background:none;box-shadow:none}
 .crest.img img{width:100%;height:100%;object-fit:contain}
 
@@ -62,7 +69,7 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .tile{background:var(--surface);border-radius:16px;padding:12px 6px 10px;text-align:center;border:1px solid var(--line);text-decoration:none;display:flex;flex-direction:column;align-items:center;min-width:0}
 .tile:hover{border-color:#c5ccd6}
 .tile .nm{font-size:12px;font-weight:600;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
-.tile .pc{font:800 22px/1.1 Sora,sans-serif}
+.tile .pc{font:800 22px/1.1 Sora,"Sora Fallback",sans-serif}
 .tile .fr{font-size:11px;color:var(--soft)}
 .tiles-all{grid-template-columns:repeat(4,1fr)}
 @media(min-width:720px){.tiles-all{grid-template-columns:repeat(10,1fr)}}
@@ -70,7 +77,7 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 /* sequência */
 .seq{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;align-items:center;gap:12px;text-decoration:none}
 .seq p{margin:0;font-size:14px;line-height:1.35;flex:1;min-width:0}
-.seq p b{font-family:Sora,sans-serif;display:block;font-size:15px}
+.seq p b{font-family:Sora,"Sora Fallback",sans-serif;display:block;font-size:15px}
 .mini{display:flex;gap:3px;margin-top:6px}
 .mini i{width:12px;height:12px;border-radius:3px;background:#d6001c}
 .mini i.u{background:var(--line)}
@@ -83,21 +90,21 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .fx li+li{border-top:1px solid #eef1f5}
 .fx a{display:flex;align-items:center;gap:8px;padding:8px 0;font-size:14px;font-weight:600;text-decoration:none;flex-wrap:wrap}
 .fx .v{color:#9aa1ab;font-weight:500}
-.fx .sc{font-family:Sora,sans-serif;font-weight:800;padding:0 4px}
+.fx .sc{font-family:Sora,"Sora Fallback",sans-serif;font-weight:800;padding:0 4px}
 .fx .when{margin-left:auto;font-weight:500;color:var(--soft);font-size:13px}
 
 /* números */
 .kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:12px 0}
 @media(min-width:720px){.kpi{grid-template-columns:repeat(4,1fr)}}
 .kpi div,.cards3>*{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px;font-size:13px;color:var(--muted);line-height:1.3;text-decoration:none}
-.kpi b,.cards3 b{display:block;font:800 22px/1.15 Sora,sans-serif;color:var(--text)}
+.kpi b,.cards3 b{display:block;font:800 22px/1.15 Sora,"Sora Fallback",sans-serif;color:var(--text)}
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
 .cards3.two{grid-template-columns:repeat(2,1fr)}
 .cards3 a{display:flex;flex-direction:column;gap:2px}
 .cards3.two a{flex-direction:row;align-items:center;gap:8px;font-weight:600;color:var(--text)}
 .lrates{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0 0}
 .lrates a{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center;font-size:12px;color:var(--muted);text-decoration:none;min-width:0}
-.lrates a b{display:block;font:800 18px/1.2 Sora,sans-serif;color:var(--text)}
+.lrates a b{display:block;font:800 18px/1.2 Sora,"Sora Fallback",sans-serif;color:var(--text)}
 .lrates a.on{border-color:var(--text);box-shadow:inset 0 0 0 1px var(--text)}
 
 /* página do clube */
@@ -112,10 +119,10 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .tabs a{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.15;padding:8px 4px;border-radius:12px;font-size:13px;font-weight:600;background:var(--surface);border:1px solid var(--line);color:var(--muted);text-decoration:none}
 .tabs a.on{background:var(--club);border-color:var(--club);color:#fff}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px}
-.ans{font:700 19px/1.3 Sora,sans-serif;letter-spacing:-.01em;margin:0}
+.ans{font:700 19px/1.3 Sora,"Sora Fallback",sans-serif;letter-spacing:-.01em;margin:0}
 .ans b{color:var(--club)}
 .pr{display:flex;align-items:baseline;gap:10px;margin-top:10px}
-.pr .p{font:800 52px/1 Sora,sans-serif;color:var(--club);letter-spacing:-.03em}
+.pr .p{font:800 52px/1 Sora,"Sora Fallback",sans-serif;color:var(--club);letter-spacing:-.03em}
 .pr .s{font-size:13px;color:var(--soft)}
 .sq{display:flex;gap:5px;margin-top:8px}
 .sq i{flex:1;aspect-ratio:1;border-radius:7px;background:var(--club);max-width:44px}
@@ -139,8 +146,8 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 
 /* jogo */
 .mhead{display:flex;align-items:center;justify-content:center;gap:18px;margin:8px 0}
-.mhead .score{font:800 36px/1 Sora,sans-serif}
-.mhead .vs{font:700 24px Sora,sans-serif;color:#9aa1ab}
+.mhead .score{font:800 36px/1 Sora,"Sora Fallback",sans-serif}
+.mhead .vs{font:700 24px Sora,"Sora Fallback",sans-serif;color:#9aa1ab}
 .chk-t{margin:14px 0 6px;font-weight:600}
 .chk{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
 .chk a{display:inline-block;padding:6px 10px;border-radius:10px;font-size:13px;font-weight:600;text-decoration:none}
@@ -149,7 +156,7 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .rank{list-style:none;margin:8px 0 0;padding:0}
 .rank a{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #eef1f5;text-decoration:none;font-size:14px}
 .rank a .t{flex:1;font-weight:600}
-.rank b{font-family:Sora,sans-serif}
+.rank b{font-family:Sora,"Sora Fallback",sans-serif}
 .rank small{color:var(--soft);min-width:58px;text-align:right}
 .block{margin-top:8px}
 .plain{padding-left:20px}
@@ -159,3 +166,4 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .foot{border-top:1px solid var(--line);background:var(--surface);padding:18px 0 28px;font-size:13px;color:var(--soft)}
 .foot .logo{color:var(--text);font-size:16px;margin:0 0 6px}
 .foot p{margin:4px 0}
+.official{margin:.4rem 0 0;font-size:.9rem}.hero .official a{color:#fff;text-decoration:underline}
