@@ -148,6 +148,7 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 
 /* tabelas */
 .tbl-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:2px 10px}
+.tbl-wrap.stats{max-width:640px}
 .tbl{width:100%;border-collapse:collapse;font-size:14px}
 .tbl th,.tbl td{padding:7px 4px;border-top:1px solid #eef1f5;text-align:left;vertical-align:middle}
 .tbl thead th{border-top:0;font-size:12px;color:var(--soft);font-weight:600}
@@ -170,9 +171,9 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .chk-t{margin:14px 0 6px;font-weight:600}
 .chk-l{margin:6px 0 4px;font-size:13px;color:var(--muted)}
 .chk{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.chk a{display:inline-block;padding:6px 10px;border-radius:10px;font-size:13px;font-weight:600;text-decoration:none}
-.chk .y a{background:#e3f3ea;color:#075c2b}
-.chk .no a{background:#eef1f5;color:var(--muted)}
+.chk a,.chk span{display:inline-block;padding:6px 10px;border-radius:10px;font-size:13px;font-weight:600;text-decoration:none}
+.chk .y a,.chk .y span{background:#e3f3ea;color:#075c2b}
+.chk .no a,.chk .no span{background:#eef1f5;color:var(--muted)}
 .rank{list-style:none;margin:8px 0 0;padding:0}
 .rank a{display:flex;align-items:center;gap:8px;padding:6px 0;border-top:1px solid #eef1f5;text-decoration:none;font-size:14px}
 .rank a .t{flex:1;font-weight:600}
