@@ -40,6 +40,9 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .top{background:var(--surface);border-bottom:1px solid var(--line)}
 .top-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
 .logo{font-weight:800;font-size:19px;display:flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.brand{display:flex;align-items:baseline;gap:4px 12px;flex-wrap:wrap;min-width:0}
+.tagline{font-size:13px;color:var(--muted);white-space:nowrap}
+@media(max-width:359px){.tagline{display:none}}
 .logo i{width:22px;height:22px;border-radius:50%;border:2.5px solid currentColor;position:relative;display:inline-block;flex:none}
 .logo i::after{content:"";position:absolute;left:-5px;right:-5px;top:50%;height:2.5px;margin-top:-1.25px;background:currentColor}
 .top ul{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex-wrap:wrap}
