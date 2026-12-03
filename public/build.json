@@ -1,7 +1,7 @@
 {
-  "data_date": "2026-11-29",
-  "built_at": "2026-12-03T02:22:14Z",
-  "source_commit": "91936e0664df5038bb0148287e48f92d7b99f658",
+  "data_date": "2026-12-03",
+  "built_at": "2026-12-03T03:22:12Z",
+  "source_commit": "8d68e6dafe333d4477590fbc83d611a99bc625cd",
   "leagues": [
     "serie-a",
     "serie-b"
