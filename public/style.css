@@ -93,7 +93,7 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 /* jogos */
 .fx{list-style:none;margin:0;padding:4px 12px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
 .fx li+li{border-top:1px solid #eef1f5}
-.fx a{display:flex;align-items:center;gap:8px;padding:8px 0;font-size:14px;font-weight:600;text-decoration:none;flex-wrap:wrap}
+.fx a,.fx .nolink{display:flex;align-items:center;gap:8px;padding:8px 0;font-size:14px;font-weight:600;text-decoration:none;flex-wrap:wrap}
 .fx .v{color:#9aa1ab;font-weight:500}
 .fx .sc{font-family:Sora,"Sora Fallback",sans-serif;font-weight:800;padding:0 4px}
 .more-games{margin-top:8px}
