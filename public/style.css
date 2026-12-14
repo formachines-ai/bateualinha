@@ -200,3 +200,6 @@ h1{font-size:clamp(22px,5vw,32px);line-height:1.15;margin:8px 0 10px;font-weight
 .tbl .sm{font-size:13px;color:var(--muted)}
 .concl{font-weight:600;max-width:720px}
 .ko{font-weight:600;color:var(--soft)}
+/* T-0095: tabela de todos os times no hub */
+.tbl.all td{min-width:3.6em}
+@media(max-width:420px){.tbl.all{font-size:12px}.tbl.all th,.tbl.all td{padding:5px 2px}.tbl.all td{min-width:0}.tbl.all thead th,.tbl.all thead small{font-size:11px}}
